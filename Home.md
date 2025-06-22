@@ -13,3 +13,4 @@
 ### 5.3.2 - Funk Update
 ### 5.4.3 - Retry Image Update (Failure)
 ### 5.6.3 - Security Update
+### 5.6.3 - Dark Mode Update
